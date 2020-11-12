@@ -6,4 +6,4 @@
   * [train-ctc](https://github.com/jpuigcerver/PyLaia/wiki/train-ctc)
   * [decode-ctc](https://github.com/jpuigcerver/PyLaia/wiki/decode-ctc)
   * [netout](https://github.com/jpuigcerver/PyLaia/wiki/netout)
-* [Migration](https://github.com/jpuigcerver/PyLaia/wiki/Migration)
+* [Changelog and Roadmap](https://github.com/jpuigcerver/PyLaia/wiki/Changelog-and-Roadmap)
