@@ -4,5 +4,46 @@
 
 </div>
 
-> **PyLaia is now powered by [PyTorchLightning](https://github.com/PyTorchLightning/pytorch-lightning)! :zap::zap::zap:** <br/>
-> Have a look at the [migration page](https://github.com/jpuigcerver/PyLaia/wiki/Migration) to learn about all the new improvements, features and breaking changes.
+> :newspaper: **PyLaia 1.0 is here** :newspaper: <br/>
+> - :1234:  Distributed training (multi-GPU) is supported <br/>
+> - :snake:  Running scripts from Python is supported <br/>
+> - :boom:  Experiments can be configured via yaml files <br/>
+> - :man_technologist:  Our most stable version yet, with dramatically improved test coverage
+
+# What is PyLaia?
+
+PyLaia is a toolkit specialized for handwritten text document analysis. More specifically, for **Handwritten Text Recognition (HTR)** and **Keyword Spotting (KWS)**.
+
+PyLaia is flexible, open-source, device-agnostic, and can be used to express a wide variety of experiments, including (but not limited to) training and inference over Convolutional and Recurrent based deep Neural Network models. The software is extensible and easily configurable and provides a rich set of functional layers with a particular focus on HTR.
+
+It has been used for conducting research over several historic text databases. Additionally, it is one of the main engines used by the [Transkribus project](https://transkribus.eu/Transkribus) where thousands of handwritten and printed pages are transcribed every week by both individuals and organizations around the world.
+
+For non-technical users or those who do not want to set-up the training/inference pipeline, PyLaia is available as a service at https://readcoop.eu/transkribus
+
+Learn more about PyLaia by looking at the **links in the sidebar!**
+
+#### History
+
+There is a predecessor to PyLaia, simply named [Laia](https://github.com/jpuigcerver/Laia). It was developed by 3 members (@jpuigcerver, @mauvilsa, @dmartinalbo) of the Pattern Recognition and Human Language Technology ([PRHLT](https://www.prhlt.upv.es)) research center in 2016.
+
+The toolkit was originally built using [Torch](http://torch.ch). Torch's development stopped around mid-2017, just as PyTorch started taking off. This gave us the motivation to build PyLaia as a second-generation system.
+
+PyLaia was written in 2018 by @jpuigcerver to carry out his Ph.D. thesis experiments and @carmocca as his undergraduate final project.
+
+Nowadays, PyLaia is maintained and developed by @carmocca thanks to financial support by the PRHLT center.
+
+## What problem does PyLaia solve?
+
+PyLaia can transcribe line-level images of printed or handwritten text. Its input images are typically variable-sized, two-dimensional, and contain a segmented line of a scanned document (e.g. forms, historical manuscripts, newspapers, etc). PyLaia's output is a sequence of characters. The characters presumably present in the input images.
+
+<div align="center">
+
+![IAM database sample](https://fki.tic.heia-fr.ch/static/img/a01-122-02.jpg)
+
+Don't worry, your images do not have to look this clean :sweat_smile: 
+
+</div>
+
+The input images must be annotated, meaning that there must be a ground-truth (aka reference) of the sequence of characters present in the image.
+
+PyLaia does not pre-process the input images. Please use different software to standardize and remove artifacts from the input data.
