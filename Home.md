@@ -34,7 +34,7 @@ Nowadays, PyLaia is maintained and developed by @carmocca thanks to financial su
 
 ## What problem does PyLaia solve?
 
-PyLaia can transcribe line-level images of printed or handwritten text. Its input images are typically variable-sized, two-dimensional, and contain a segmented line of a scanned document (e.g. forms, historical manuscripts, newspapers, etc). PyLaia's output is a sequence of characters. The characters presumably present in the input images.
+PyLaia can transcribe line-level images of printed or handwritten text. Its input images are typically variable-sized, two-dimensional, and contain a segmented line of a scanned document (e.g. forms, historical manuscripts, newspapers, etc). PyLaia's output is a sequence of characters, the characters presumably present in the input images.
 
 <div align="center">
 
@@ -44,6 +44,6 @@ Don't worry, your images do not have to look this clean :sweat_smile:
 
 </div>
 
-The input images must be annotated, meaning that there must be a ground-truth (aka reference) of the sequence of characters present in the image.
+The input images must be annotated, meaning that there must be a ground-truth (aka reference) of the sequence of characters present in the image. The reference does not need to include the position of each character in the image, but their order must be preserved.
 
 PyLaia does not pre-process the input images. Please use different software to standardize and remove artifacts from the input data.
