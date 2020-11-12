@@ -79,7 +79,7 @@ from laia.scripts.htr.decode_ctc import run
 from laia.scripts.htr.netout import run
 ```
 
-The keyword (optional) parameters of each function are given using dataclasses. These act as set parameter interfaces. For example:
+The keyword (optional) parameters of each function are given using dataclasses. These act as parameter interfaces. For example:
 
 ```python
 import laia.common.arguments as args
