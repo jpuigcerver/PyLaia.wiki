@@ -1,4 +1,4 @@
-# Via shell
+# Using shell
 
 > Note: PyLaia is only officially supported for Linux
 
@@ -68,7 +68,7 @@ Regardless of what is set in the configuration file, parameters can be overridde
 $ pylaia-htr-train-ctc --config=train_config.yaml --trainer.gpus=4
 ```
 
-# Via Python
+# Using Python
 
 PyLaia's scripts can also be run using Python. Import them with any of:
 
