@@ -1,4 +1,4 @@
-# Changelog
+# :writing_hand: Changelog
 
 All notable changes to this project will be documented here.
 The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
@@ -58,7 +58,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 ## [0.1.0] - 2020-06-19 (Stable unreleased)
 ## [0.0.1] - 2017-10-30 (First commit)
 
-# Roadmap (in no particular order)
+# :dart: Roadmap (in no particular order)
 
 - Improve half-precision support
 - Improve segmentation output
