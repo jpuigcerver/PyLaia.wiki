@@ -51,7 +51,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 ### Fixed
 
 - Fix WER calculation when long delimiters are used
-- Hundreds of other fixes and refactors to improve the code quality!
+- Hundreds of other minor fixes and refactors to improve the code quality!
 
 ## [0.1.0] - 2020-06-19 (Stable unreleased)
 ## [0.0.1] - 2017-10-30 (First commit)
