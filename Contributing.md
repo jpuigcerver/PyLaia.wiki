@@ -31,3 +31,5 @@ Do not worry about code formatting, `pre-commit` will do the work for you when y
 ```console
 pre-commit run --all-files
 ```
+
+Commits and pull requests are tested using GitHub actions CI, so you don't have to worry about testing each Python and PyTorch version combination.
