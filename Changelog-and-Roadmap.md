@@ -12,7 +12,6 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Support distributed training
 - Support other optimizers than RMSProp (SGD and Adam)
 - Support color images
-- Add a `__version__` attribute.
 - Log the installed version of each module when scripts are called from shell
 - Add char/word segmentation to the decode script
 - Add several badges to the README
