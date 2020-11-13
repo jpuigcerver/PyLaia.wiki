@@ -40,7 +40,7 @@ PyLaia can transcribe line-level images of printed or handwritten text. Its inpu
 
 ![IAM database sample](https://fki.tic.heia-fr.ch/static/img/a01-122-02.jpg)
 
-Don't worry, your images do not have to look this clean :sweat_smile: 
+Don't worry, your images do not have to look this clean.
 
 </div>
 
