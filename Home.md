@@ -22,7 +22,7 @@ For non-technical users or those who do not want to set-up the training/inferenc
 
 Learn more about PyLaia by looking at the **links in the sidebar!**
 
-#### History
+### History
 
 There is a predecessor to PyLaia, simply named [Laia](https://github.com/jpuigcerver/Laia). It was developed by 3 members (@jpuigcerver, @mauvilsa, @dmartinalbo) of the Pattern Recognition and Human Language Technology ([PRHLT](https://www.prhlt.upv.es)) research center in 2016.
 
