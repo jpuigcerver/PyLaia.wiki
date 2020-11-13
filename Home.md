@@ -50,4 +50,4 @@ PyLaia does not pre-process the input images. Please use different software to s
 
 ## Thanks!
 
-If you found any errors, found something confusing, or know how to improve this wiki, please do not hesitate to file a GitHub Issue :heart: 
+If you found any errors, think something confusing, or know how to improve this wiki, please do not hesitate to file a GitHub Issue :heart: 
