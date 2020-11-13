@@ -21,10 +21,10 @@ usage: pylaia-htr-train-ctc [-h] ...
 Each script has a set of required positional parameters and multiple sets of optional arguments, for example:
 
 ```console
-$ pylaia-htr-train-ctc syms img_dirs {tr,va}_txt_table --trainer.gpus=2
+$ pylaia-htr-train-ctc syms [img_dir] {tr,va}_txt_table --trainer.gpus=2
 ```
 
-where `syms`, `img_dirs`, `tr_txt_table`, and `va_txt_table` are required positional arguments and `gpus` is an optional argument inside the `trainer` set of arguments. Default values are automatically set for each optional parameter, however, you may want to override these to fit your use case. All optional parameters are prepended by `--`.
+where `syms`, `[img_dir]`, `tr_txt_table`, and `va_txt_table` are required positional arguments and `gpus` is an optional argument inside the `trainer` set of arguments. Default values are automatically set for each optional parameter, however, you may want to override these to fit your use case. All optional parameters are prepended by `--`.
 
 ### Arguments format
 
@@ -34,7 +34,7 @@ Parameters passed via shell of a type do not use the exact same notation as Pyth
 - `""` (empty string): `--param=`
 - string: `--param=Adam` or `--param='Adam'`
 - number: `--param=1.234`
-- `list` or `tuple`: `--param=[one,two,three]` or `--param=['one', 'two', 'three']` 
+- `list` or `tuple`: `--param=[one,two,three]` or `--param='[one, two, three]'` 
 - `bool`: `--param=yes|true|on` or `--param=no|false|off`. Case insensitive.
 
 PyLaia uses [jsonargparse](https://github.com/omni-us/jsonargparse) to expose its complex API to the command line. For further details, have a look at [its docs](https://omni-us.github.io/jsonargparse).
