@@ -1,5 +1,5 @@
 * [Home](https://github.com/jpuigcerver/PyLaia/wiki/Home)
-<!---
+<!--
 * [Tutorial](https://github.com/jpuigcerver/PyLaia/wiki/Tutorial)
 -->
 * HTR scripts
