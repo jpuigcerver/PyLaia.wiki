@@ -1,4 +1,4 @@
-Contributions are welcome! Either by reporting bugs, requesting features or even creating a pull request yourself.
+Contributions are welcome! Either by reporting bugs, requesting features, or even creating a pull request yourself.
 
 Use this recipe to get ready to work on PyLaia:
 
