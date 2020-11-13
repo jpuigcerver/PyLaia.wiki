@@ -12,6 +12,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 ### Added
 
 - Support distributed training
+- Scripts can now be configured using yaml configuration files
 - Support other optimizers than RMSProp (SGD and Adam)
 - Support color images
 - Log the installed version of each module when scripts are called from shell
@@ -29,7 +30,6 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Add script to visualize the segmentation output
 - Use Codecov to produce test coverage reports
 - Code is now analyzed using CodeFactor
-- Scripts can now be configured using yaml configuration files
 
 ### Changed
 
