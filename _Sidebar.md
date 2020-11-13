@@ -11,4 +11,3 @@
   * [netout](https://github.com/jpuigcerver/PyLaia/wiki/netout)
 * [Changelog and Roadmap](https://github.com/jpuigcerver/PyLaia/wiki/Changelog-and-Roadmap)
 -->
-* [Contributing](https://github.com/jpuigcerver/PyLaia/wiki/Contributing)
