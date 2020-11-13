@@ -47,3 +47,7 @@ Don't worry, your images do not have to look this clean.
 The input images must be annotated, meaning that there must be a ground-truth (aka reference) of the sequence of characters present in the image. The reference does not need to include the position of each character in the image, but their order must be preserved.
 
 PyLaia does not pre-process the input images. Please use different software to standardize and remove artifacts from the input data.
+
+## Thanks!
+
+If you found any errors, found something confusing, or know how to improve this wiki, please do not hesitate to file a GitHub Issue :heart: 
