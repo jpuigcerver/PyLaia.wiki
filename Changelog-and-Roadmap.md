@@ -26,7 +26,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Users can run the PyLaia scripts using Python now
 - Support half-precision training for fixed height models.
 - Exit training if a delimiter is not present in the vocabulary
-- Dramatically improve our test suite
+- Drastically improve our test suite, we now have a 91% coverage
 - Add script to visualize the segmentation output
 - Use Codecov to produce test coverage reports
 - Code is now analyzed using CodeFactor
