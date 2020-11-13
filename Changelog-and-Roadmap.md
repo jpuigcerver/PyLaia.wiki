@@ -25,8 +25,6 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Add isort to pre-commit to keep consistent imports throughout the codebase
 - Users can run the PyLaia scripts using Python now
 - Support half-precision training for fixed height models.
-- Exit training if a delimiter is not present in the vocabulary
-- Drastically improve our test suite, we now have a 91% coverage
 - Add script to visualize the segmentation output
 - Use Codecov to produce test coverage reports
 - Code is now analyzed using CodeFactor
@@ -40,6 +38,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Change Travis CI for GitHub actions
 - Greatly improve the progress bar. It is used now in all scripts
 - The entire shell API has changed for the better (thanks to jsonargparse). Arguments are now separated into groups and help messages are clearer.
+- Drastically improve our test suite, we now have a 91% coverage
 
 ### Removed
 
@@ -53,6 +52,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 ### Fixed
 
 - Fix WER calculation when long delimiters are used
+- Exit training if a delimiter is not present in the vocabulary
 - Hundreds of other minor fixes and refactors to improve the code quality!
 
 ## [0.1.0] - 2020-06-19 (Stable unreleased)
