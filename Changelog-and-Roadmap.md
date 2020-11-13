@@ -7,9 +7,9 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 ## [Unreleased]
 -->
 
-## [1.0.0] - TBD
+### [1.0.0] - TBD
 
-### Added
+#### Added
 
 - Support distributed training
 - Scripts can now be configured using yaml configuration files
@@ -29,7 +29,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Use Codecov to produce test coverage reports
 - Code is now analyzed using CodeFactor
 
-### Changed
+#### Changed
 
 - Make Python 3.6 the minimum supported version
 - Make PyTorch 1.4.0 the minimum supported version
@@ -40,7 +40,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - The entire shell API has changed for the better (thanks to jsonargparse). Arguments are now separated into groups and help messages are clearer.
 - Drastically improve our test suite, we now have a 91% coverage
 
-### Removed
+#### Removed
 
 - Remove egs directory. These live now at https://github.com/carmocca/PyLaia-examples
 - Remove Baidu's CTC loss in favor of PyTorch's
@@ -49,14 +49,16 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Remove CTCLatticeGenerator. Please open an issue if you were using it
 - We no longer support saving checkpoints for more than one metric. Will be added back in a future version
 
-### Fixed
+#### Fixed
 
 - Fix WER calculation when long delimiters are used
 - Exit training if a delimiter is not present in the vocabulary
 - Hundreds of other minor fixes and refactors to improve the code quality!
 
-## [0.1.0] - 2020-06-19 (Stable unreleased)
-## [0.0.1] - 2017-10-30 (First commit)
+### [0.1.0] - 2020-06-19 (Stable unreleased)
+### [0.0.1] - 2017-10-30 (First commit)
+
+---
 
 # :dart: Roadmap (in no particular order)
 
