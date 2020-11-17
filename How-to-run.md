@@ -32,7 +32,8 @@ Parameters passed via shell of a type do not use the exact same notation as Pyth
 
 - `None`: `--param=null`
 - `""` (empty string): `--param=`
-- string: `--param=Adam` or `--param='Adam'`
+- `" "` (one space): `--param="' '"` or `--param=\ `
+- `str`: `--param=Adam` or `--param='Adam'`
 - number: `--param=1.234`
 - `list` or `tuple`: `--param=[one,two,three]` or `--param='[one, two, three]'` 
 - `bool`: `--param=yes|true|on` or `--param=no|false|off`. Case insensitive.
