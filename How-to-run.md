@@ -45,7 +45,7 @@ PyLaia uses [jsonargparse](https://github.com/omni-us/jsonargparse) to expose it
 Each script can generate its default configuration file:
 
 ```console
-$ pylaia-htr-train-ctc --print-config > train_config.yaml
+$ pylaia-htr-train-ctc --print_config > train_config.yaml
 $ cat train_config.yaml
 common:
   checkpoint: null
