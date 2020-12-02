@@ -1,4 +1,4 @@
-# :dart: Roadmap (in no particular order)
+# :dart: (in no particular order)
 
 - Improve half-precision support
 - Improve segmentation output
