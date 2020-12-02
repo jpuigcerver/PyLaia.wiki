@@ -10,4 +10,4 @@
   * [decode-ctc](https://github.com/jpuigcerver/PyLaia/wiki/decode-ctc)
   * [netout](https://github.com/jpuigcerver/PyLaia/wiki/netout)
 -->
-* [Changelog and Roadmap](https://github.com/jpuigcerver/PyLaia/wiki/Changelog-and-Roadmap)
+* [Roadmap](https://github.com/jpuigcerver/PyLaia/wiki/Roadmap)
