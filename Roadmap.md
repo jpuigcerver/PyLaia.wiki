@@ -1,4 +1,4 @@
-###  (in no particular order)
+### :dart: (in no particular order)
 
 ##### Improve half-precision support
 
