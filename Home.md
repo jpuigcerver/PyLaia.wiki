@@ -16,9 +16,9 @@ PyLaia is a toolkit specialized for handwritten text document analysis. More spe
 
 PyLaia is flexible, open-source, device-agnostic, and can be used to express a wide variety of experiments, including (but not limited to) training and inference over Convolutional and Recurrent based deep Neural Network models. The software is extensible and easily configurable and provides a rich set of functional layers with a particular focus on HTR.
 
-It has been used for conducting research over several historic text databases. Additionally, it is one of the main engines used by the [Transkribus project](https://transkribus.eu/Transkribus) where thousands of handwritten and printed pages are transcribed every week by both individuals and organizations around the world.
+It has been used for conducting research over several historic text databases. Additionally, it is one of the main engines used by the [Transkribus project](https://transkribus.eu/Transkribus) where thousands of handwritten and printed pages are transcribed every week by both individuals and organizations around the world. Tested in many languages: English, Spanish, Latin, Bengali, Hebrew, Arabic, Swedish, German, Italian, ...
 
-For non-technical users or those who do not want to set-up the training/inference pipeline, PyLaia is available as a service at https://readcoop.eu/transkribus
+For non-technical users or those who do not want to set-up the training/inference pipeline, PyLaia is available as a service at https://readcoop.eu/transkribus. Consulting and custom support tailored to your needs is also available through [Transkriptorium](http://www.transkriptorium.com).
 
 Learn more about PyLaia by looking at the **links in the sidebar!**
 
@@ -28,9 +28,7 @@ There is a predecessor to PyLaia, simply named [Laia](https://github.com/jpuigce
 
 The toolkit was originally built using [Torch](http://torch.ch). Torch's development stopped around mid-2017, just as PyTorch started taking off. This gave us the motivation to build PyLaia as a second-generation system.
 
-PyLaia was written in 2018 by @jpuigcerver to carry out his Ph.D. thesis experiments and @carmocca as his undergraduate final project.
-
-Nowadays, PyLaia is maintained and developed by @carmocca thanks to financial support by the PRHLT center.
+PyLaia was written in 2018 by @jpuigcerver to carry out his Ph.D. thesis experiments and @carmocca as his undergraduate final project. 
 
 ## What problem does PyLaia solve?
 
