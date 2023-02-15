@@ -15,7 +15,8 @@ Download these two test images and create a text file (`test_img_list.txt`) cont
 
 ![example_0_resized](https://user-images.githubusercontent.com/100838858/219007024-f45433e7-99fd-43b0-bce6-93f63fa72a8f.jpg)
 ![example_1_resized](https://user-images.githubusercontent.com/100838858/219008758-c0097bb4-c55a-4652-ad2e-bba350bee0e4.jpg)
-```
+
+```sh
 mkdir data
 wget https://user-images.githubusercontent.com/100838858/219007024-f45433e7-99fd-43b0-bce6-93f63fa72a8f.jpg -O data/example01.jpg
 wget https://user-images.githubusercontent.com/100838858/219008758-c0097bb4-c55a-4652-ad2e-bba350bee0e4.jpg -O data/example02.jpg
@@ -64,24 +65,24 @@ data/example02.jpg ikke gjøre Regning paa,
 #### Without any language model 
 
 To decode without language model (faster), use the following command:
-```
+```sh
 pylaia-htr-decode-ctc --config my_custom_config.yaml --decode.use_language_model false | tee predict.txt
 ```
 
 In this configuration, you can also get confidence scores:
 * at line-level 
-```
+```sh
 pylaia-htr-decode-ctc --config my_custom_config.yaml --decode.use_language_model false --decode.print_line_confidence_scores true | tee predict.txt
 ```
-```
+```sh
 data/example01.jpg 0.99 og Valstad kan vi vist                                                                                                                                                             
 data/example02.jpg 0.98 ikke gjøre Regning paa,
 ```
 * at word-level 
-```
+```sh
 pylaia-htr-decode-ctc --config my_custom_config.yaml --decode.use_language_model false --decode.print_word_confidence_scores true | tee predict.txt
 ```
-```
+```sh
 data/example01.jpg ['1.00', '1.00', '1.00', '1.00', '1.00'] og Valstad kan vi vist                                                                                                                         
 data/example02.jpg ['1.00', '0.91', '1.00', '0.99'] ikke gjøre Regning paa,
 ```
