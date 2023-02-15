@@ -1,13 +1,12 @@
 * [Home](https://github.com/jpuigcerver/PyLaia/wiki/Home)
+* Documentation
+  * [Installation](https://github.com/jpuigcerver/PyLaia/wiki/Installation)
+  * [How to run the code](https://github.com/jpuigcerver/PyLaia/wiki/How-to-run)
+  * [Use an existing model](https://github.com/jpuigcerver/PyLaia/wiki/inference) 
+  * [Create and train your own model](https://github.com/jpuigcerver/PyLaia/wiki/train-ctc)
+  * [Decode with/withour language model](https://github.com/jpuigcerver/PyLaia/wiki/train-ctc)
 <!--
+* [netout](https://github.com/jpuigcerver/PyLaia/wiki/netout)
+* [Roadmap](https://github.com/jpuigcerver/PyLaia/wiki/Roadmap)
 * [Tutorial](https://github.com/jpuigcerver/PyLaia/wiki/Tutorial)
 -->
-* HTR scripts
-  * [How to run](https://github.com/jpuigcerver/PyLaia/wiki/How-to-run)
-<!--
-  * [create-model](https://github.com/jpuigcerver/PyLaia/wiki/create-model)
-  * [train-ctc](https://github.com/jpuigcerver/PyLaia/wiki/train-ctc)
-  * [decode-ctc](https://github.com/jpuigcerver/PyLaia/wiki/decode-ctc)
-  * [netout](https://github.com/jpuigcerver/PyLaia/wiki/netout)
--->
-* [Roadmap](https://github.com/jpuigcerver/PyLaia/wiki/Roadmap)
