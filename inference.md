@@ -27,7 +27,25 @@ Note that these images are already resized to a fixed height of 128 pixels. If y
 
 ### 3. Create your custom configuration file
 
-Copy the following YAML file into `my_custom_config.yaml`
+#### Basic decoding
+
+Copy the following YAML file into `my_decode_config.yaml`
+
+```yaml
+common:
+  experiment_dirname: pylaia-huginmunin
+  model_filename: pylaia-huginmunin/model
+decode:
+  convert_spaces: true
+  join_string: ''
+  use_language_model: False
+img_list: test_img_list.txt
+syms: pylaia-huginmunin/syms.txt
+```
+
+#### With an ARPA language model 
+
+Copy the following YAML file into `my_decode_config_with_lm.yaml`
 
 ```yaml
 common:
@@ -47,32 +65,17 @@ syms: pylaia-huginmunin/syms.txt
 
 ### 4. Predict using PyLaia 
 
-
-#### With an ARPA language model 
-
-This will combine PyLaia (the optical model) with the ARPA language model located in `pylaia-huginmunin/language_model.arpa.gz`.
-
-```sh
-pylaia-htr-decode-ctc --config my_custom_config.yaml | tee predict.txt
-```
-
-The predictions in the `predict.txt` file should look like : 
-```
-data/example01.jpg og Valstad kan vi vist
-data/example02.jpg ikke gjøre Regning paa,
-``` 
-
-#### Without any language model 
+#### Basic decoding 
 
 To decode without language model (faster), use the following command:
 ```sh
-pylaia-htr-decode-ctc --config my_custom_config.yaml --decode.use_language_model false | tee predict.txt
+pylaia-htr-decode-ctc --config my_decode_config.yaml | tee predict.txt
 ```
 
 In this configuration, you can also get confidence scores:
 * at line-level 
 ```sh
-pylaia-htr-decode-ctc --config my_custom_config.yaml --decode.use_language_model false --decode.print_line_confidence_scores true | tee predict.txt
+pylaia-htr-decode-ctc --config my_decode_config.yaml --decode.print_line_confidence_scores true | tee predict.txt
 ```
 ```sh
 data/example01.jpg 0.99 og Valstad kan vi vist                                                                                                                                                             
@@ -80,9 +83,23 @@ data/example02.jpg 0.98 ikke gjøre Regning paa,
 ```
 * at word-level 
 ```sh
-pylaia-htr-decode-ctc --config my_custom_config.yaml --decode.use_language_model false --decode.print_word_confidence_scores true | tee predict.txt
+pylaia-htr-decode-ctc --config my_decode_config.yaml --decode.print_word_confidence_scores true | tee predict.txt
 ```
 ```sh
 data/example01.jpg ['1.00', '1.00', '1.00', '1.00', '1.00'] og Valstad kan vi vist                                                                                                                         
 data/example02.jpg ['1.00', '0.91', '1.00', '0.99'] ikke gjøre Regning paa,
 ```
+
+#### With an ARPA language model 
+
+This will combine PyLaia (the optical model) with the ARPA language model located in `pylaia-huginmunin/language_model.arpa.gz`.
+
+```sh
+pylaia-htr-decode-ctc --config my_decode_config_with_lm.yaml | tee predict.txt
+```
+
+The predictions in the `predict.txt` file should look like : 
+```
+data/example01.jpg og Valstad kan vi vist
+data/example02.jpg ikke gjøre Regning paa,
+``` 
